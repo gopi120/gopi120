@@ -1,8 +1,6 @@
-Hi, I'm Gopi Krishna 👋
+# Hi, I'm Gopi Krishna 👋
 
 **Data Engineer | Azure & AWS | PySpark · Python · SQL**
-
-[GitHub profile](https://github.com/gopi120)
 
 I build dependable data pipelines and analytics products across healthcare, financial services, and retail. My work focuses on scalable ingestion, data quality, lakehouse patterns, and making data easier to trust and use.
 
@@ -13,10 +11,9 @@ I build dependable data pipelines and analytics products across healthcare, fina
 - **AWS:** Glue, EMR, Lambda, S3
 - **Analytics:** Power BI, data profiling, reporting
 
-## Featured projects
+## Featured project
 
-- [Azure Lakehouse Pipeline](./azure-lakehouse-pipeline/) — portfolio project demonstrating incremental ingestion, transformations, data quality checks, and curated Parquet outputs using public data.
-- More projects in progress: streaming event processing and AWS batch ETL.
+- [Azure Lakehouse Pipeline](https://github.com/gopi120/azure-lakehouse-pipeline) — local portfolio demonstration of incremental batch processing, validation, deduplication, and partitioned Parquet output.
 
 ## Background
 
@@ -25,9 +22,4 @@ I build dependable data pipelines and analytics products across healthcare, fina
 - M.S. Business Analytics — Lewis University
 - B.Tech. Computer Science and Networks — Kakatiya Institute of Technology and Sciences
 
-## Connect
-
-- LinkedIn: [LinkedIn](https://www.linkedin.com/)
-- Email: Add a public contact email when ready
-
-*Portfolio projects use public or synthetic data and are independent demonstrations. They do not contain employer code or data
+*Portfolio projects use public or synthetic data and are independent demonstrations. They do not contain employer code or data.*
